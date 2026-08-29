@@ -1,0 +1,23 @@
+{
+  "name": "hve-core-pinned",
+  "owner": {
+    "name": "Local"
+  },
+  "metadata": {
+    "description": "SHA-pinned HVE Core marketplace",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "hve-core",
+      "description": "HVE Core pinned to a reviewed commit",
+      "version": "3.2.2",
+      "source": {
+        "source": "github",
+        "repo": "microsoft/hve-core",
+        "sha": "88596674c4774a63cdcf54596f51dfefa8f0af9f",
+        "path": "."
+      }
+    }
+  ]
+}
